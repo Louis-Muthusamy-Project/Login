@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+.Login {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.Login form {
+  width: 30%;
+  height: 90%;
+  background-color: rgb(73, 155, 128);
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+  border-radius: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.input {
+  height: 30px;
+  width: 80%;
+  border-radius: 15px;
+}
+
+#Button {
+  height: 30px;
+  width: 80%;
+  border-radius: 20px;
+}
